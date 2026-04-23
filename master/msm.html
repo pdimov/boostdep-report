@@ -20,7 +20,8 @@
     <h3><code>&lt;boost/assert.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/backmp11/detail/state_machine_base.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/backmp11/detail/transition_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/state_machine_def.hpp&gt;</code></li>
     </ul>
   <h2 id="bind"><a href="bind.html"><em>bind</em></a></h2>
@@ -34,18 +35,17 @@
     </ul>
   <h2 id="config"><a href="config.html"><em>config</em></a></h2>
     <h3><code>&lt;boost/config.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/msm/backmp11/detail/state_machine_base.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>
     </ul>
   <h2 id="core"><a href="core.html"><em>core</em></a></h2>
     <h3><code>&lt;boost/core/ignore_unused.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/core/no_exceptions_support.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/noncopyable.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/copy_policies.hpp&gt;</code></li>
@@ -53,15 +53,12 @@
     <h3><code>&lt;boost/ref.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/utility/enable_if.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/container.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/operator.hpp&gt;</code></li>
@@ -214,10 +211,10 @@
     </ul>
   <h2 id="mp11"><a href="mp11.html"><em>mp11</em></a></h2>
     <h3><code>&lt;boost/mp11.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/detail/dispatch_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/backmp11/detail/history_impl.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/backmp11/detail/state_machine_base.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/backmp11/detail/state_tags.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mp11/mpl_list.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
@@ -226,10 +223,8 @@
     <h3><code>&lt;boost/mpl/advance.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/dispatch_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/dispatch_table.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/and.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/mpl_utils.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/assert.hpp&gt;</code></h3><ul>
@@ -256,9 +251,6 @@
       <li>from <code>&lt;boost/msm/mpl_graph/detail/incidence_list_graph.ipp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/mpl_graph.hpp&gt;</code></li>
     </ul>
-    <h3><code>&lt;boost/mpl/begin.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
-    </ul>
     <h3><code>&lt;boost/mpl/begin_end.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
@@ -268,8 +260,6 @@
       <li>from <code>&lt;boost/msm/back/favor_compile_time.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/detail/row2_helper.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/internal_row.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/row2.hpp&gt;</code></li>
@@ -282,7 +272,7 @@
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/copy.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/front/common_states.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/detail/adjacency_list_graph.ipp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/detail/incidence_list_graph.ipp&gt;</code></li>
     </ul>
@@ -303,14 +293,10 @@
     <h3><code>&lt;boost/mpl/empty.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/breadth_first_search.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/equal.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/mpl_graph/detail/incidence_list_graph.ipp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/erase.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/erase_key.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/mpl_graph/detail/incidence_list_graph.ipp&gt;</code></li>
@@ -318,8 +304,6 @@
     <h3><code>&lt;boost/mpl/eval_if.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/operator.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/state_grammar.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/stt_grammar.hpp&gt;</code></li>
@@ -351,8 +335,6 @@
     <h3><code>&lt;boost/mpl/front.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/detail/incidence_list_graph.ipp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/greater.hpp&gt;</code></h3><ul>
@@ -379,8 +361,6 @@
     <h3><code>&lt;boost/mpl/identity.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/if.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
@@ -408,7 +388,6 @@
     <h3><code>&lt;boost/mpl/int.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/common_states.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/detail/common_states.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>
@@ -416,8 +395,7 @@
     <h3><code>&lt;boost/mpl/is_sequence.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/front/states.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/less_equal.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>
@@ -448,7 +426,6 @@
     <h3><code>&lt;boost/mpl/pair.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/breadth_first_search.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/depth_first_search.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/detail/adjacency_list_graph.ipp&gt;</code></li>
@@ -463,7 +440,6 @@
     <h3><code>&lt;boost/mpl/pop_front.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/dispatch_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/dispatch_table.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/favor_runtime_speed.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/mpl_graph/breadth_first_search.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/mpl/push_back.hpp&gt;</code></h3><ul>
@@ -613,9 +589,6 @@
       <li>from <code>&lt;boost/msm/front/detail/common_states.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>
     </ul>
-    <h3><code>&lt;boost/type_traits/add_reference.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
-    </ul>
     <h3><code>&lt;boost/type_traits/is_base_of.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/dispatch_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/dispatch_table.hpp&gt;</code></li>
@@ -625,18 +598,14 @@
     <h3><code>&lt;boost/type_traits/is_convertible.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/state_machine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/state_machine.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/type_traits/is_same.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/back/dispatch_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back/metafunctions.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/dispatch_table.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/back11/metafunctions.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/msm/backmp11/detail/metafunctions.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/msm/front/detail/state_tags.hpp&gt;</code></li>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/type_traits/remove_pointer.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/msm/backmp11/state_machine.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/type_traits/remove_reference.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/msm/front/euml/common.hpp&gt;</code></li>

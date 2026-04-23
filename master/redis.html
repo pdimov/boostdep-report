@@ -34,6 +34,7 @@
       <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/cancel_after.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/redis_stream.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/cancel_at.hpp&gt;</code></h3><ul>
@@ -46,16 +47,21 @@
       <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/connect_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/exec_fsm.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/exec_one_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/reader_fsm.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/receive_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/run_fsm.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/sentinel_resolve_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/writer_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/connect_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/exec_one_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/is_terminal_cancel.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/reader_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/run_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/writer_fsm.ipp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/compose.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/redis_stream.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/connect.hpp&gt;</code></h3><ul>
@@ -71,9 +77,12 @@
       <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/connect_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/exec_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/exec_one_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/multiplexer.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/reader_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/receive_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/run_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/sentinel_resolve_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/writer_fsm.ipp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/experimental/cancellation_condition.hpp&gt;</code></h3><ul>
@@ -81,6 +90,9 @@
     </ul>
     <h3><code>&lt;boost/asio/experimental/channel.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
+    </ul>
+    <h3><code>&lt;boost/asio/experimental/channel_error.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/redis/impl/receive_fsm.ipp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/experimental/parallel_group.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
@@ -121,20 +133,29 @@
       <li>from <code>&lt;boost/redis/detail/redis_stream.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/asio/write.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/write.hpp&gt;</code></li>
     </ul>
   <h2 id="assert"><a href="assert.html"><em>assert</em></a></h2>
     <h3><code>&lt;boost/assert.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/redis/adapter/detail/adapters.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/connection.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/redis_stream.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/resp3_type_to_error.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/sentinel_resolve_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/writer_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/connect_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/error.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/exec_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/exec_one_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/flat_tree.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/multiplexer.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/read_buffer.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/receive_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/response.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/sentinel_resolve_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/sentinel_utils.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/subscription_tracker.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/writer_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/resp3/impl/parser.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/resp3/impl/type.ipp&gt;</code></li>
@@ -153,6 +174,9 @@
     </ul>
     <h3><code>&lt;boost/core/span.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/redis/detail/read_buffer.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/sentinel_utils.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/push_parser.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/resp3/flat_tree.hpp&gt;</code></li>
     </ul>
   <h2 id="mp11"><a href="mp11.html"><em>mp11</em></a></h2>
     <h3><code>&lt;boost/mp11.hpp&gt;</code></h3><ul>
@@ -168,15 +192,20 @@
       <li>from <code>&lt;boost/redis/adapter/ignore.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/connect_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/exec_fsm.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/exec_one_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/multiplexer.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/read_buffer.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/reader_fsm.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/receive_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/redis_stream.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/run_fsm.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/detail/sentinel_resolve_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/detail/writer_fsm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/error.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/exec_one_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/log_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/run_fsm.ipp&gt;</code></li>
+      <li>from <code>&lt;boost/redis/impl/sentinel_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/impl/writer_fsm.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/resp3/parser.hpp&gt;</code></li>
       <li>from <code>&lt;boost/redis/response.hpp&gt;</code></li>
@@ -190,6 +219,7 @@
     </ul>
   <h2 id="throw_exception"><a href="throw_exception.html"><em>throw_exception</em></a></h2>
     <h3><code>&lt;boost/throw_exception.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/redis/impl/flat_tree.ipp&gt;</code></li>
       <li>from <code>&lt;boost/redis/resp3/serialization.hpp&gt;</code></li>
     </ul>
 
