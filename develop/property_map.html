@@ -52,42 +52,6 @@
     <h3><code>&lt;boost/lexical_cast.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/property_map/dynamic_property_map.hpp&gt;</code></li>
     </ul>
-  <h2 id="mpl"><a href="mpl.html"><em>mpl</em></a></h2>
-    <h3><code>&lt;boost/mpl/and.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/function_property_map.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/property_map/transform_value_property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/assert.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/bool.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/dynamic_property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/has_xxx.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/if.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/property_map/property_map_iterator.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/not.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/function_property_map.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/property_map/transform_value_property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/mpl/or.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
-    </ul>
-  <h2 id="smart_ptr"><a href="smart_ptr.html"><em>smart_ptr</em></a></h2>
-    <h3><code>&lt;boost/smart_ptr.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/dynamic_property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/smart_ptr/shared_array.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/shared_array_property_map.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/smart_ptr/shared_ptr.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/property_map/vector_property_map.hpp&gt;</code></li>
-    </ul>
   <h2 id="throw_exception"><a href="throw_exception.html"><em>throw_exception</em></a></h2>
     <h3><code>&lt;boost/throw_exception.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/property_map/dynamic_property_map.hpp&gt;</code></li>
@@ -109,6 +73,9 @@
       <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
       <li>from <code>&lt;boost/property_map/property_map_iterator.hpp&gt;</code></li>
     </ul>
+    <h3><code>&lt;boost/type_traits/make_void.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/property_map/property_map.hpp&gt;</code></li>
+    </ul>
   <h2 id="utility"><a href="utility.html"><em>utility</em></a></h2>
     <h3><code>&lt;boost/utility/result_of.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/property_map/function_property_map.hpp&gt;</code></li>
@@ -127,14 +94,11 @@
     <li><a href="iterator.html#detail">adds <em>detail</em></a></li>
     <li><a href="iterator.html#fusion">adds <em>fusion</em></a></li>
     <li><a href="iterator.html#mp11">adds <em>mp11</em></a></li>
+    <li><a href="iterator.html#mpl">adds <em>mpl</em></a></li>
     <li><a href="iterator.html#optional">adds <em>optional</em></a></li>
   </ul>
   <h2><a href="lexical_cast.html"><em>lexical_cast</em></a></h2><ul>
     <li><a href="lexical_cast.html#container">adds <em>container</em></a></li>
-  </ul>
-  <h2><a href="mpl.html"><em>mpl</em></a></h2><ul>
-    <li><a href="mpl.html#predef">adds <em>predef</em></a></li>
-    <li><a href="mpl.html#preprocessor">adds <em>preprocessor</em></a></li>
   </ul>
   <h2><a href="type_index.html"><em>type_index</em></a></h2><ul>
     <li><a href="type_index.html#container_hash">adds <em>container_hash</em></a></li>
@@ -155,13 +119,15 @@
     <li><a href="fusion.html#tuple">adds <em>tuple</em></a></li>
     <li><a href="fusion.html#typeof">adds <em>typeof</em></a></li>
   </ul>
+  <h2><a href="mpl.html"><em>mpl</em></a></h2><ul>
+    <li><a href="mpl.html#predef">adds <em>predef</em></a></li>
+  </ul>
 
 
 <h1 id="reverse-dependencies">Reverse dependencies for <em>property_map</em></h1>
   <h2 id="reverse-graph"><a href="graph.html"><em>graph</em></a></h2>
     <h3><code>&lt;boost/property_map/dynamic_property_map.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/graph/detail/read_graphviz_new.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/graph/detail/read_graphviz_spirit.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/graphml.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/graphviz.hpp&gt;</code></li>
       <li>from <code>&lt;libs/graph/src/read_graphviz_new.cpp&gt;</code></li>
@@ -212,6 +178,7 @@
       <li>from <code>&lt;boost/graph/make_connected.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/make_maximal_planar.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/max_cardinality_matching.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/graph/maximum_adjacency_search.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/maximum_weighted_matching.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/minimum_degree_ordering.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/named_function_params.hpp&gt;</code></li>
@@ -248,8 +215,10 @@
     </ul>
     <h3><code>&lt;boost/property_map/shared_array_property_map.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/graph/johnson_all_pairs_shortest.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/graph/maximum_adjacency_search.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/mcgregor_common_subgraphs.hpp&gt;</code></li>
       <li>from <code>&lt;boost/graph/named_function_params.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/graph/stoer_wagner_min_cut.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/property_map/transform_value_property_map.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/graph/adjacency_matrix.hpp&gt;</code></li>

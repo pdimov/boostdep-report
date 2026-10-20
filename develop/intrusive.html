@@ -10,7 +10,9 @@
 <h1 id="primary-dependencies">Primary dependencies for <em>intrusive</em></h1>
   <h2 id="assert"><a href="assert.html"><em>assert</em></a></h2>
     <h3><code>&lt;boost/assert.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/intrusive/bstree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/assert.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/unordered_bucket_manager.hpp&gt;</code></li>
     </ul>
   <h2 id="config"><a href="config.html"><em>config</em></a></h2>
     <h3><code>&lt;boost/config.hpp&gt;</code></h3><ul>
@@ -46,10 +48,12 @@
       <li>from <code>&lt;boost/intrusive/detail/minimal_less_equal_header.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/minimal_pair_header.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/mpl.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/detail/node_chain_sort.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/node_cloner_disposer.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/node_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/node_to_value.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/parent_from_member.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/detail/prime_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/rbtree_node.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/simple_disposers.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/size_holder.hpp&gt;</code></li>
@@ -63,29 +67,35 @@
       <li>from <code>&lt;boost/intrusive/detail/twin.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/uncast.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/value_functors.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/detail/value_traits_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/workaround.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/intrusive_fwd.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/pointer_rebind.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/unordered_bucket_manager.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/cstdint.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/detail/hash.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/hash_combine.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/hash_mix.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/intrusive/hashtable.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/detail/prime_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/intrusive_fwd.hpp&gt;</code></li>
     </ul>
   <h2 id="move"><a href="move.html"><em>move</em></a></h2>
     <h3><code>&lt;boost/move/adl_move_swap.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/bstree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/hashtable.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/list.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/sgtree.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/slist.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/treap.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/unordered_bucket_manager.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/algo/detail/search.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/intrusive/hashtable.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/detail/prime_holder.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/core.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/detail/hashtable_node.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/unordered_bucket_manager.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/detail/force_ptr.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/detail/array_initializer.hpp&gt;</code></li>
@@ -95,9 +105,6 @@
     </ul>
     <h3><code>&lt;boost/move/detail/iterator_traits.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/detail/iterator.hpp&gt;</code></li>
-    </ul>
-    <h3><code>&lt;boost/move/detail/launder.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/intrusive/detail/parent_from_member.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/detail/meta_utils_core.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/detail/iterator.hpp&gt;</code></li>
@@ -123,6 +130,7 @@
       <li>from <code>&lt;boost/intrusive/detail/hashtable_node.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/hook_traits.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/member_value_traits.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/unordered_bucket_manager.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/detail/type_traits.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/intrusive/detail/mpl.hpp&gt;</code></li>
@@ -145,6 +153,7 @@
       <li>from <code>&lt;boost/intrusive/splaytree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/treap.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/treap_set.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/intrusive/unordered_bucket_manager.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/unordered_set.hpp&gt;</code></li>
     </ul>
 
@@ -177,6 +186,7 @@
     </ul>
     <h3><code>&lt;boost/intrusive/detail/ebo_functor_holder.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/compare_functors.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/flat_tree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/pmr/resource_adaptor.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/intrusive/detail/has_member_function_callable_with.hpp&gt;</code></h3><ul>
@@ -192,8 +202,8 @@
       <li>from <code>&lt;boost/container/detail/iterator.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/intrusive/detail/math.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/container/src/monotonic_buffer_resource.cpp&gt;</code></li>
-      <li>from <code>&lt;libs/container/src/pool_resource.cpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/pool_resource.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/pmr/monotonic_buffer_resource.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/intrusive/detail/minimal_less_equal_header.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/flat_map.hpp&gt;</code></li>
@@ -219,6 +229,9 @@
     <h3><code>&lt;boost/intrusive/detail/reverse_iterator.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/iterators.hpp&gt;</code></li>
     </ul>
+    <h3><code>&lt;boost/intrusive/detail/slist_node.hpp&gt;</code></h3><ul>
+      <li>from <code>&lt;boost/container/detail/multiallocation_chain.hpp&gt;</code></li>
+    </ul>
     <h3><code>&lt;boost/intrusive/detail/tree_value_compare.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/tree.hpp&gt;</code></li>
     </ul>
@@ -230,7 +243,8 @@
     </ul>
     <h3><code>&lt;boost/intrusive/linear_slist_algorithms.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/block_slist.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/container/src/pool_resource.cpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/multiallocation_chain.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/pool_resource.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/intrusive/list.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/adaptive_node_pool_impl.hpp&gt;</code></li>
@@ -247,7 +261,9 @@
       <li>from <code>&lt;boost/container/detail/adaptive_node_pool_impl.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/allocator_version_traits.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/multiallocation_chain.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/node_alloc_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/node_pool_impl.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/pool_common.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/tree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/experimental/nest.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/hub.hpp&gt;</code></li>
@@ -270,7 +286,6 @@
     </ul>
     <h3><code>&lt;boost/intrusive/slist.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/adaptive_node_pool_impl.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/detail/multiallocation_chain.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/node_pool_impl.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/pool_common.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/pool_common_alloc.hpp&gt;</code></li>
