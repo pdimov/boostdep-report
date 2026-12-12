@@ -1,0 +1,3 @@
+@import '../report.css';
+.report-revision::after { content: 'HEAD-7b29ce9'; }
+.report-timestamp::after { content: '12/12/2026 17:01:28,43'; }
