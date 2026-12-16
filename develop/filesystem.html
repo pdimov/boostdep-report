@@ -17,6 +17,10 @@
       <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
       <li>from <code>&lt;libs/filesystem/src/path.cpp&gt;</code></li>
       <li>from <code>&lt;libs/filesystem/src/path_traits.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
   <h2 id="atomic"><a href="atomic.html"><em>atomic</em></a></h2>
     <h3><code>&lt;boost/atomic/atomic_ref.hpp&gt;</code></h3><ul>
@@ -40,21 +44,21 @@
     </ul>
     <h3><code>&lt;boost/config/pragma_message.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/config.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/config/warning_disable.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;libs/filesystem/src/codecvt_error_category.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/config/workaround.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/windows_file_codecvt.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/codecvt_facet.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/cstdint.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/operations.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/detail/workaround.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/config.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
     </ul>
   <h2 id="container_hash"><a href="container_hash.html"><em>container_hash</em></a></h2>
     <h3><code>&lt;boost/container_hash/hash_fwd.hpp&gt;</code></h3><ul>
@@ -62,7 +66,8 @@
     </ul>
   <h2 id="core"><a href="core.html"><em>core</em></a></h2>
     <h3><code>&lt;boost/core/bit.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
   <h2 id="detail"><a href="detail.html"><em>detail</em></a></h2>
     <h3><code>&lt;boost/detail/bitmask.hpp&gt;</code></h3><ul>
@@ -94,33 +99,36 @@
     </ul>
   <h2 id="predef"><a href="predef.html"><em>predef</em></a></h2>
     <h3><code>&lt;boost/predef/library/c/cloudabi.h&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/predef/os/bsd/free.h&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/predef/os/bsd/open.h&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/predef/platform.h&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/unique_path.cpp&gt;</code></li>
     </ul>
   <h2 id="scope"><a href="scope.html"><em>scope</em></a></h2>
     <h3><code>&lt;boost/scope/unique_fd.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/directory.cpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/posix_tools.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/common.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/scope/unique_resource.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/windows_tools.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/common.hpp&gt;</code></li>
     </ul>
   <h2 id="smart_ptr"><a href="smart_ptr.html"><em>smart_ptr</em></a></h2>
     <h3><code>&lt;boost/smart_ptr/intrusive_ptr.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/directory.hpp&gt;</code></li>
       <li>from <code>&lt;boost/filesystem/exception.hpp&gt;</code></li>
       <li>from <code>&lt;libs/filesystem/src/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/directory.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/smart_ptr/intrusive_ref_counter.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/directory.hpp&gt;</code></li>
@@ -143,11 +151,19 @@
       <li>from <code>&lt;libs/filesystem/src/error_handling.hpp&gt;</code></li>
       <li>from <code>&lt;libs/filesystem/src/exception.cpp&gt;</code></li>
       <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/posix_tools.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/windows_tools.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/common.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/common.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/system/system_category.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;libs/filesystem/src/exception.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/system/system_error.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/exception.hpp&gt;</code></li>
@@ -165,30 +181,30 @@
     </ul>
   <h2 id="winapi"><a href="winapi.html"><em>winapi</em></a></h2>
     <h3><code>&lt;boost/winapi/basic_types.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/directory.cpp&gt;</code></li>
       <li>from <code>&lt;libs/filesystem/src/error_handling.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/windows_tools.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/common.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/winapi/bcrypt.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/winapi/config.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;libs/filesystem/src/platform_config.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/winapi/crypt.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/winapi/dll.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/winapi/error_codes.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;libs/filesystem/src/error_handling.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/unique_path.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/winapi/get_last_error.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;libs/filesystem/src/error_handling.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/unique_path.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/unique_path.cpp&gt;</code></li>
     </ul>
 
 

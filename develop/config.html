@@ -593,7 +593,6 @@
       <li>from <code>&lt;boost/container/detail/container_rebind.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/copy_move_algo.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/deque_impl.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/detail/destroyers.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/dlmalloc.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/flat_tree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/function_detector.hpp&gt;</code></li>
@@ -622,6 +621,7 @@
       <li>from <code>&lt;boost/container/detail/pool_common.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/pool_common_alloc.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/range_utils.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/rollback_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/singleton.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/spin_mutex.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/std_fwd.hpp&gt;</code></li>
@@ -703,7 +703,6 @@
       <li>from <code>&lt;boost/container/node_allocator.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/node_handle.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/options.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/pmr/polymorphic_allocator.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/scoped_allocator_fwd.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/segtor.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/set.hpp&gt;</code></li>
@@ -1168,21 +1167,21 @@
     </ul>
     <h3><code>&lt;boost/config/pragma_message.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/config.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/directory.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/directory.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/config/warning_disable.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;libs/filesystem/src/codecvt_error_category.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/config/workaround.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;libs/filesystem/src/windows_file_codecvt.hpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/codecvt_facet.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/cstdint.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/operations.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/posix/operations.cpp&gt;</code></li>
+      <li>from <code>&lt;libs/filesystem/src/windows/operations.cpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/detail/workaround.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/filesystem/config.hpp&gt;</code></li>
-      <li>from <code>&lt;libs/filesystem/src/operations.cpp&gt;</code></li>
     </ul>
   <h2 id="reverse-flyweight"><a href="flyweight.html"><em>flyweight</em></a></h2>
     <h3><code>&lt;boost/config.hpp&gt;</code></h3><ul>
@@ -1967,7 +1966,6 @@
       <li>from <code>&lt;boost/intrusive/detail/algo_type.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/algorithm.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/any_node_and_algorithms.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/intrusive/detail/array_initializer.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/assert.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/avltree_node.hpp&gt;</code></li>
       <li>from <code>&lt;boost/intrusive/detail/bstree_algorithms_base.hpp&gt;</code></li>

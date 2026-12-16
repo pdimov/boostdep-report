@@ -63,7 +63,6 @@
       <li>from <code>&lt;boost/container/detail/container_rebind.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/copy_move_algo.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/deque_impl.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/detail/destroyers.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/dlmalloc.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/flat_tree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/function_detector.hpp&gt;</code></li>
@@ -92,6 +91,7 @@
       <li>from <code>&lt;boost/container/detail/pool_common.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/pool_common_alloc.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/range_utils.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/rollback_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/singleton.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/spin_mutex.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/std_fwd.hpp&gt;</code></li>
@@ -173,7 +173,6 @@
       <li>from <code>&lt;boost/container/node_allocator.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/node_handle.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/options.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/pmr/polymorphic_allocator.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/scoped_allocator_fwd.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/segtor.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/set.hpp&gt;</code></li>
@@ -374,6 +373,7 @@
     </ul>
     <h3><code>&lt;boost/move/algo/detail/rotate.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/deque_impl.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/rollback_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/devector.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/stable_vector.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/string.hpp&gt;</code></li>
@@ -390,7 +390,6 @@
       <li>from <code>&lt;boost/container/vector.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/core.hpp&gt;</code></h3><ul>
-      <li>from <code>&lt;boost/container/detail/guards_dended.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/experimental/nest.hpp&gt;</code></li>
     </ul>
     <h3><code>&lt;boost/move/detail/addressof.hpp&gt;</code></h3><ul>
@@ -411,7 +410,6 @@
       <li>from <code>&lt;boost/container/detail/deque_impl.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/dispatch_uses_allocator.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/flat_tree.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/detail/guards_dended.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/iterators.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/node_alloc_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/pair.hpp&gt;</code></li>
@@ -435,12 +433,12 @@
       <li>from <code>&lt;boost/container/detail/advanced_insert_int.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/copy_move_algo.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/deque_impl.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/detail/destroyers.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/flat_tree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/iterator_to_raw_pointer.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/memtransfer.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/multiallocation_chain.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/node_alloc_holder.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/rollback_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/experimental/segmented_destroy_n.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/experimental/segmented_find.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/experimental/segmented_reverse.hpp&gt;</code></li>
@@ -499,12 +497,12 @@
     <h3><code>&lt;boost/move/detail/to_raw_pointer.hpp&gt;</code></h3><ul>
       <li>from <code>&lt;boost/container/detail/adaptive_node_pool_impl.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/deque_impl.hpp&gt;</code></li>
-      <li>from <code>&lt;boost/container/detail/destroyers.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/flat_tree.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/multiallocation_chain.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/node_alloc_holder.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/node_pool_impl.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/detail/pool_common.hpp&gt;</code></li>
+      <li>from <code>&lt;boost/container/detail/rollback_utils.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/devector.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/experimental/nest.hpp&gt;</code></li>
       <li>from <code>&lt;boost/container/hub.hpp&gt;</code></li>
